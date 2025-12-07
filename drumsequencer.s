@@ -91,7 +91,7 @@ addi $r8, $r2, 0                   #Shift through r7 for layer 2
 
 #Loop through each tick
     addi $r6, $r0, 0                   #Tick Counter (Init)
-    addi $r16, $r0, 7                  #Tick Threshold
+    addi $r16, $r0, 6                  #Tick Threshold
 
     processTick:
     addi $r25, $r0, 1
