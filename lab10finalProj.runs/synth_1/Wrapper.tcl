@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/ss1434/lab10finalProj/lab10finalProj.runs/synth_1/Wrapper.tcl"
+  variable script "C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/Wrapper.tcl"
   variable category "vivado_synth"
 }
 
@@ -70,26 +70,40 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param chipscope.maxJobs 3
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir C:/Users/ss1434/lab10finalProj/lab10finalProj.cache/wt [current_project]
-set_property parent.project_path C:/Users/ss1434/lab10finalProj/lab10finalProj.xpr [current_project]
+set_property webtalk.parent_dir C:/Users/ss1434/lab10-finalproj/lab10finalProj.cache/wt [current_project]
+set_property parent.project_path C:/Users/ss1434/lab10-finalproj/lab10finalProj.xpr [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo c:/Users/ss1434/lab10finalProj/lab10finalProj.cache/ip [current_project]
+set_property ip_output_repo c:/Users/ss1434/lab10-finalproj/lab10finalProj.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_verilog -library xil_defaultlib {
-  C:/Users/ss1434/lab10finalProj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v
-  C:/Users/ss1434/lab10finalProj/lab10finalProj.srcs/sources_1/imports/proc/ROM.v
-  C:/Users/ss1434/lab10finalProj/lab10finalProj.srcs/sources_1/imports/proc/nCount64.v
-  C:/Users/ss1434/lab10finalProj/lab10finalProj.srcs/sources_1/imports/proc/processor.v
-  C:/Users/ss1434/lab10finalProj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/ROM.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/alu.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dec5to32.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/fullAdder.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/logicCalc.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/nCount64.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/paramsingleReg.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/processor.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/regfile.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/shifter.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/zeroReg.v
+  C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -100,6 +114,9 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
+read_xdc C:/Users/ss1434/lab10-finalproj/master.xdc
+set_property used_in_implementation false [get_files C:/Users/ss1434/lab10-finalproj/master.xdc]
+
 set_param ips.enableIPCacheLiteLoad 1
 close [open __synthesis_is_running__ w]
 

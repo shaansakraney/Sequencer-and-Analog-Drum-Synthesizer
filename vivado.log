@@ -1,0 +1,304 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Sat Dec  6 18:31:55 2025
+# Process ID: 9780
+# Current directory: C:/Users/ss1434/lab10-finalproj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13040 C:\Users\ss1434\lab10-finalproj\lab10finalProj.xpr
+# Log file: C:/Users/ss1434/lab10-finalproj/vivado.log
+# Journal file: C:/Users/ss1434/lab10-finalproj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/ss1434/lab10-finalproj/lab10finalProj.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/ss1434/lab10finalProj' since last save.
+WARNING: [filemgmt 56-2] Default IP Output Path : Could not find the directory 'C:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1', nor could it be found using path 'C:/Users/ss1434/lab10finalProj/lab10finalProj.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2021.1/data/ip'.
+open_project: Time (s): cpu = 00:00:23 ; elapsed = 00:00:13 . Memory (MB): peak = 1329.469 ; gain = 0.000
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Common 17-9] Error reading message records.
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  6 18:59:30 2025...
+nition of module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'fullAdderM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CLA_8()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CLA_8.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CarryCalc()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CarryCalc.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'dffe_ref()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dffe_ref.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'fullAdderM()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdder.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'singleReg()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/singleReg.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+[Sat Dec  6 18:39:28 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/runme.log
+add_files -fileset constrs_1 -norecurse C:/Users/ss1434/lab10-finalproj/master.xdc
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1
+
+launch_runs synth_1 -jobs 6
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CLA_8' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CarryCalc' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'fullAdderM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CLA_8()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CLA_8.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CarryCalc()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CarryCalc.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'dffe_ref()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dffe_ref.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'fullAdderM()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdder.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'singleReg()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/singleReg.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+[Sat Dec  6 18:42:18 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1
+
+launch_runs synth_1 -jobs 6
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CLA_8' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CarryCalc' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'fullAdderM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CLA_8()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CLA_8.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CarryCalc()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CarryCalc.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'dffe_ref()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dffe_ref.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'fullAdderM()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdder.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'singleReg()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/singleReg.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+[Sat Dec  6 18:43:56 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 6
+[Sat Dec  6 18:45:43 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+[Sat Dec  6 18:46:38 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1
+
+launch_runs synth_1 -jobs 6
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CLA_8' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CarryCalc' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'fullAdderM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CLA_8()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CLA_8.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CarryCalc()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CarryCalc.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'dffe_ref()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dffe_ref.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'fullAdderM()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdder.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'singleReg()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/singleReg.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+[Sat Dec  6 19:03:50 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 6
+[Sat Dec  6 19:04:56 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1525.727 ; gain = 0.000
+INFO: [Project 1-479] Netlist was created with Vivado 2021.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.021 . Memory (MB): peak = 2199.332 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2199.332 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2199.332 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:16 ; elapsed = 00:00:12 . Memory (MB): peak = 2336.859 ; gain = 1007.391
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1
+
+launch_runs synth_1 -jobs 6
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CLA_8' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CarryCalc' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'fullAdderM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CLA_8()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CLA_8.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CarryCalc()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CarryCalc.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'dffe_ref()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dffe_ref.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'fullAdderM()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdder.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'singleReg()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/singleReg.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+[Sat Dec  6 19:20:39 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1
+
+launch_runs synth_1 -jobs 6
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CLA_8' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CarryCalc' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'fullAdderM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CLA_8()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CLA_8.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CarryCalc()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CarryCalc.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'dffe_ref()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dffe_ref.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'fullAdderM()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdder.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'singleReg()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/singleReg.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+[Sat Dec  6 19:21:34 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 6
+[Sat Dec  6 19:22:46 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+[Sat Dec  6 19:23:40 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2021.1
+  **** Build date : Jun 10 2021 at 20:17:23
+    ** Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2021.1
+  ****** Build date   : May 26 2021-13:32:33
+    **** Build number : 2021.1.1622050353
+      ** Copyright 2017-2025 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:12 . Memory (MB): peak = 2355.211 ; gain = 2.504
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292AE245CA
+set_property PROGRAM.FILE {C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/Wrapper.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/Wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1
+
+launch_runs synth_1 -jobs 6
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CLA_8' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'CarryCalc' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'fullAdderM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v:1]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CLA_8()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CLA_8.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'CarryCalc()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/CarryCalc.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'dffe_ref()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dffe_ref.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'fullAdderM()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdder.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/fullAdderM.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'singleReg()' found in library 'xil_defaultlib'
+Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/singleReg.v
+	(Active) Duplicate found at line 1 of file C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v
+[Sat Dec  6 19:27:21 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 6
+[Sat Dec  6 19:28:17 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+[Sat Dec  6 19:29:31 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/impl_1/Wrapper.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  6 19:47:46 2025...

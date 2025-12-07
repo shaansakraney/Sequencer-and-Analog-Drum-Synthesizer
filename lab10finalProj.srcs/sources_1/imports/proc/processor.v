@@ -243,7 +243,7 @@ module processor(
     assign multPulse = isMult && (mdcounter == 8'b0);
     assign divPulse = isDiv && (mdcounter == 8'b0);
 
-    multdiv_mine cpumultdiv(.data_operandA(ALUinA), .data_operandB(ALUinB), .ctrl_MULT(multPulse), .ctrl_DIV(divPulse), .clock(clock), .data_result(multdivAns), .data_exception(multdivExceptionFlag), .data_resultRDY(multDivReady));
+    //multdiv_mine cpumultdiv(.data_operandA(ALUinA), .data_operandB(ALUinB), .ctrl_MULT(multPulse), .ctrl_DIV(divPulse), .clock(clock), .data_result(multdivAns), .data_exception(multdivExceptionFlag), .data_resultRDY(multDivReady));
     //multdiv cpumultdiv(.data_operandA(DX_Aout), .data_operandB(DX_Bout), .ctrl_MULT(multPulse), .ctrl_DIV(divPulse), .clock(clock), .data_result(multdivAns), .data_exception(), .data_resultRDY(multDivReady));
 
     assign doingMultDiv = (isMult || isDiv) && ~multDivReady;

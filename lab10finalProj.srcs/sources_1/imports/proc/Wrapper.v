@@ -25,8 +25,8 @@
  **/
 
 module Wrapper (clock, reset,
-				SW[15:0], 
-				LED[15:0],
+				SW, 
+				LED,
 				BTNU, BTND, BTNC, BTNL, BTNR, LED16_B, LED16_G, LED16_R, 
 				layer0, layer1
 				);
@@ -34,22 +34,28 @@ module Wrapper (clock, reset,
 	//input: switches and buttons
 
 	//STILL NEED TO ADD JA Pins for output
-	input SW[15:0], BTNU, BTND, BTNC, BTNL, BTNR;
-	output LED[15:0], LED16_B, LED16_G, LED16_R;
+	input [15:0] SW;
+	output [15:0] LED;
+	input BTNU, BTND, BTNC, BTNL, BTNR;
+	output LED16_B, LED16_G, LED16_R, layer0, layer1;
 	wire [7:0] switches, LEDs;
 	wire [4:0] btns;
-	wire [3:0] LEDrgb;
+	wire [2:0] LEDrgb;
 
 	assign switches = {SW[15:8]};
-	assign LEDS = {LED[15:8]};
+	//assign LEDS = {LED[15:8]};
 	assign btns = {BTNU, BTND, BTNC, BTNL, BTNR};
-	assign LEDrgb = {LED16_R, LED16_G, LED16_B};
+	//assign LEDrgb = {LED16_R, LED16_G, LED16_B};
+	assign LED16_B = LEDrgb[0];
+	assign LED16_G = LEDrgb[1];
+	assign LED16_R = LEDrgb[2];
+	
 	
 
 	//normalize to 32 bits for regfile in/out;
 	wire [31:0] Switches32, Leds32, btns32, rgb32;
 	assign Switches32 = {24'b0, switches};
-	assign Leds32 = {24'b0, LEDS};
+	assign LED = {Leds32[7:0], Leds32[15:8]};
 	assign btns32 = {27'b0, btns};
 	assign rgb32 = {29'b0, LEDrgb};
 	assign layersOut32 = {30'b0, layer1, layer0};
@@ -91,7 +97,7 @@ module Wrapper (clock, reset,
 		.ctrl_writeEnable(rwe), .ctrl_reset(reset), 
 		.ctrl_writeReg(rd),
 		.ctrl_readRegA(rs1), .ctrl_readRegB(rs2), 
-		.data_writeReg(rData), .data_readRegA(regA), .data_readRegB(regB)
+		.data_writeReg(rData), .data_readRegA(regA), .data_readRegB(regB),
 		.inSwitches(Switches32), .inbtns(btns32), .outLeds(Leds32), .outRGB(rgb32));
 		
 	// Processor Memory (RAM)

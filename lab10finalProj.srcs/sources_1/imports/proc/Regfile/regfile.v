@@ -2,7 +2,7 @@ module regfile (
 	clock,
 	ctrl_writeEnable, ctrl_reset, ctrl_writeReg,
 	ctrl_readRegA, ctrl_readRegB, data_writeReg,
-	data_readRegA, data_readRegB
+	data_readRegA, data_readRegB,
 	inSwitches, inbtns, outLeds, outRGB
 );
 
@@ -19,7 +19,7 @@ module regfile (
 	output [31:0] outLeds, outRGB;
 
 	wire [31:0] BTNUreg, BTNDreg, BTNCreg, BTNLreg, BTNRreg;
-	assign 
+	//assign 
 	
 	assign dataToWrite = (ctrl_writeReg == 5'd10) ? inSwitches : data_writeReg;
 
