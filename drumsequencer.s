@@ -68,19 +68,22 @@ nop
 beforeSave:
 addi $r2, $r10, 0
 afterNoteSavingLogic:
+addi $r20, $r0, 1
 
 
 #---------------------------------------Play Switch-------------------------------------------
 playMusic: 
 #Note On
 addi $r15, $r0, 1                  #Initialize r15 equals 
+addi $r21, $r0, 1
 bne $r14, $r15, endOfPlayMusic                    #If play switch not 1, don't play
+addi $r22, $r0, 1
 nop
 nop
-
+addi $r23, $r0, 1
 
 playIsGood:
-addi $r20, $r0, 1
+addi $r24, $r0, 1
 
 addi $r7, $r1, 0                   #Shift through r7 for layer 1
 addi $r8, $r2, 0                   #Shift through r7 for layer 2
@@ -91,7 +94,7 @@ addi $r8, $r2, 0                   #Shift through r7 for layer 2
     addi $r16, $r0, 7                  #Tick Threshold
 
     processTick:
-    addi $r21, $r0, 1
+    addi $r25, $r0, 1
 
     #Loop through how many cycles note is on
     and $r17, $r15, $r7                #register 17 contains current tick of layer 1
