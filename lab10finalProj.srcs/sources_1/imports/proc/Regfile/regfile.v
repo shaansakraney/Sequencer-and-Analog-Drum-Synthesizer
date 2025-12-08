@@ -3,21 +3,35 @@ module regfile (
 	ctrl_writeEnable, ctrl_reset, ctrl_writeReg,
 	ctrl_readRegA, ctrl_readRegB, data_writeReg,
 	data_readRegA, data_readRegB,
-	inSwitches, inbtns, outLeds, outRGB
+	inSwitches, inbtns, outLeds, playin, layersOut, currLayer, layer1data, layer2data
 );
 
 	input clock, ctrl_writeEnable, ctrl_reset;
 	input [4:0] ctrl_writeReg, ctrl_readRegA, ctrl_readRegB;
 	input [31:0] data_writeReg;
 	wire [31:0] dataToWrite;
-
+	output currLayer;
+    output [7:0] layer1data, layer2data;
+    
 	//I/O stuff: (all are 0 padded above)
 		//BTN order: {BTNU, BTND, BTNC, BTNL, BTNR};
+	wire[31:0] BTNU32, BTND32, BTNC32, BTNL32, BTNR32;
+	assign BTNR32 = {31'b0, inbtns[0]};
+	assign BTNL32 = {31'b0, inbtns[1]};
+	//LR not needed right now 
+	assign BTNC32 = {31'b0, inbtns[2]};
+    assign BTND32 = {31'b0, inbtns[3]};
+	assign BTNU32 = {31'b0, inbtns[4]};
+	
 		//switches are from left to right (1st click is bit 7, last click is bit 0)
 		
 	input [31:0] inSwitches, inbtns;
-	output [31:0] outLeds, outRGB;
-
+	output [31:0] outLeds, layersOut;
+    
+    input playin;
+    wire [31:0] playin32;
+    assign playin32 = {31'b0, playin};
+    
 	wire [31:0] BTNUreg, BTNDreg, BTNCreg, BTNLreg, BTNRreg;
 	//assign 
 	
@@ -53,11 +67,14 @@ module regfile (
 
 	//reg 10 is for switches
 	singleReg reg10(.dataIn(inSwitches), .wEnable(1'b1), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[10]));
-
-	singleReg reg11(.dataIn(dataToWrite), .wEnable(WregEn[11]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[11]));
-	singleReg reg12(.dataIn(dataToWrite), .wEnable(WregEn[12]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[12]));
-	singleReg reg13(.dataIn(dataToWrite), .wEnable(WregEn[13]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[13]));
-	singleReg reg14(.dataIn(dataToWrite), .wEnable(WregEn[14]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[14]));
+    //reg 11 BTNU, reg 12 BTND, reg 13 BTNC
+	singleReg reg11(.dataIn(BTNU32), .wEnable(1'b1), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[11]));
+	singleReg reg12(.dataIn(BTND32), .wEnable(1'b1), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[12]));
+	singleReg reg13(.dataIn(BTNC32), .wEnable(1'b1), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[13]));
+	
+	//playswitch;
+	singleReg reg14(.dataIn(playin32), .wEnable(1'b1), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[14]));
+	
 	singleReg reg15(.dataIn(dataToWrite), .wEnable(WregEn[15]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[15]));
 	singleReg reg16(.dataIn(dataToWrite), .wEnable(WregEn[16]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[16]));
 	singleReg reg17(.dataIn(dataToWrite), .wEnable(WregEn[17]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[17]));
@@ -73,6 +90,7 @@ module regfile (
 	singleReg reg26(.dataIn(dataToWrite), .wEnable(WregEn[26]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[26]));
 	singleReg reg27(.dataIn(dataToWrite), .wEnable(WregEn[27]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[27]));
 	singleReg reg28(.dataIn(dataToWrite), .wEnable(WregEn[28]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[28]));
+	//output 
 	singleReg reg29(.dataIn(dataToWrite), .wEnable(WregEn[29]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[29]));
 
 	singleReg reg30(.dataIn(dataToWrite), .wEnable(WregEn[30]), .clk(clock), .reset(ctrl_reset), .dataOut(regOut[30]));
@@ -95,9 +113,26 @@ module regfile (
 
 	assign data_readRegA = AreadVal;
 	assign data_readRegB = BreadVal;
-
+    
+    //right hand lights:
+    wire [7:0] tickOneHot;
+    assign tickOneHot[7] = (playin == 1'b1) ? ((regOut[6] == 3'd0) ? 1'b1 : 1'b0) : 1'b0;
+    assign tickOneHot[6] = (playin == 1'b1) ? ((regOut[6] == 3'd1) ? 1'b1 : 1'b0) : 1'b0;
+    assign tickOneHot[5] = (playin == 1'b1) ? ((regOut[6] == 3'd2) ? 1'b1 : 1'b0) : 1'b0;
+    assign tickOneHot[4] = (playin == 1'b1) ? ((regOut[6] == 3'd3) ? 1'b1 : 1'b0) : 1'b0;
+    assign tickOneHot[3] = (playin == 1'b1) ? ((regOut[6] == 3'd4) ? 1'b1 : 1'b0) : 1'b0;
+    assign tickOneHot[2] = (playin == 1'b1) ? ((regOut[6] == 3'd5) ? 1'b1 : 1'b0) : 1'b0;
+    assign tickOneHot[1] = (playin == 1'b1) ? ((regOut[6] == 3'd6) ? 1'b1 : 1'b0) : 1'b0;
+    assign tickOneHot[0] = (playin == 1'b1) ? ((regOut[6] == 3'd7) ? 1'b1 : 1'b0) : 1'b0;
+    
 	//output assignments:
-	assign outLeds = regOut[10];
-	//assign outRGB
+	assign outLeds = {16'b0, tickOneHot, regOut[10][7:0]};
+	//use regOut[9] to 7 segment display
+	assign layersOut = regOut[29];
+	assign currLayer = regOut[9][1];
+	//assign currLayer = regOut[10][0];
+	assign layer1data = regOut[1][7:0];
+	assign layer2data = regOut[2][7:0];
+	
 
 endmodule

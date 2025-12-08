@@ -1,7 +1,7 @@
 Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2021.1 (win64) Build 3247384 Thu Jun 10 19:36:33 MDT 2021
-| Date         : Sat Dec  6 19:28:46 2025
+| Date         : Mon Dec  8 00:42:28 2025
 | Host         : P1-03 running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file Wrapper_control_sets_placed.rpt
 | Design       : Wrapper
@@ -23,11 +23,11 @@ Table of Contents
 +----------------------------------------------------------+-------+
 |                          Status                          | Count |
 +----------------------------------------------------------+-------+
-| Total control sets                                       |     1 |
-|    Minimum number of control sets                        |     1 |
+| Total control sets                                       |    57 |
+|    Minimum number of control sets                        |    57 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |     0 |
+| Unused register locations in slices containing registers |    37 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -39,15 +39,15 @@ Table of Contents
 +--------------------+-------+
 |       Fanout       | Count |
 +--------------------+-------+
-| Total control sets |     1 |
+| Total control sets |    57 |
 | >= 0 to < 4        |     0 |
 | >= 4 to < 6        |     0 |
 | >= 6 to < 8        |     0 |
-| >= 8 to < 10       |     1 |
-| >= 10 to < 12      |     0 |
+| >= 8 to < 10       |    26 |
+| >= 10 to < 12      |     3 |
 | >= 12 to < 14      |     0 |
 | >= 14 to < 16      |     0 |
-| >= 16              |     0 |
+| >= 16              |    28 |
 +--------------------+-------+
 * Control sets can be remapped at either synth_design or opt_design
 
@@ -58,22 +58,78 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |               0 |            0 |
-| No           | No                    | Yes                    |               8 |            4 |
+| No           | No                    | No                     |              58 |           37 |
+| No           | No                    | Yes                    |               0 |            0 |
 | No           | Yes                   | No                     |               0 |            0 |
-| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | No                     |             633 |          284 |
 | Yes          | No                    | Yes                    |               0 |            0 |
-| Yes          | Yes                   | No                     |               0 |            0 |
+| Yes          | Yes                   | No                     |             624 |          240 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
 4. Detailed Control Set Information
 -----------------------------------
 
-+------------------+---------------+------------------+------------------+----------------+--------------+
-|   Clock Signal   | Enable Signal | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
-+------------------+---------------+------------------+------------------+----------------+--------------+
-|  clock_IBUF_BUFG |               | reset_IBUF       |                4 |              8 |         2.00 |
-+------------------+---------------+------------------+------------------+----------------+--------------+
++--------------------------+---------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|       Clock Signal       |                Enable Signal                |               Set/Reset Signal              | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------------------+---------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_38   |                                             |                2 |              8 |         4.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_48   |                                             |                3 |              8 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_39   |                                             |                2 |              8 |         4.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_46   |                                             |                3 |              8 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_1    |                                             |                6 |              8 |         1.33 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_35   |                                             |                2 |              8 |         4.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_45   |                                             |                3 |              8 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_2    |                                             |                3 |              8 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_7    |                                             |                6 |              8 |         1.33 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_4    |                                             |                3 |              8 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_8    |                                             |                2 |              8 |         4.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_43   |                                             |                2 |              8 |         4.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg__0_0 |                                             |                4 |              8 |         2.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_49   |                                             |                2 |              8 |         4.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_41   |                                             |                1 |              8 |         8.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_36   |                                             |                3 |              8 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_40   |                                             |                4 |              8 |         2.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_6    |                                             |                5 |              8 |         1.60 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_34   |                                             |                5 |              8 |         1.60 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_3    |                                             |                3 |              8 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_5    |                                             |                4 |              8 |         2.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_47   |                                             |                6 |              8 |         1.33 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_42   |                                             |                4 |              8 |         2.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_44   |                                             |                5 |              8 |         1.60 |
+|  clock_IBUF              |                                             |                                             |                4 |              9 |         2.25 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg__0   |                                             |                7 |              9 |         1.29 |
+|  myVga/pll/inst/clk_out1 | myVga/Display/vPos                          |                                             |                4 |             10 |         2.50 |
+|  myVga/pll/inst/clk_out1 |                                             |                                             |                4 |             10 |         2.50 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_37   |                                             |                8 |             10 |         1.25 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_44   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_20   |               15 |             24 |         1.60 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_48   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_24   |               10 |             24 |         2.40 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_47   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_23   |               17 |             24 |         1.41 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_42   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_18   |                9 |             24 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_37   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_13   |               14 |             24 |         1.71 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_5    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_30   |                5 |             24 |         4.80 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_45   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_21   |               10 |             24 |         2.40 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_3    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_28   |                5 |             24 |         4.80 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_6    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_31   |                8 |             24 |         3.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_34   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_9    |               12 |             24 |         2.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_36   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_12   |                7 |             24 |         3.43 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_40   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_16   |               14 |             24 |         1.71 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_41   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_17   |                5 |             24 |         4.80 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg__0_0 | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg__0_2 |               13 |             24 |         1.85 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_8    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_33   |                8 |             24 |         3.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_43   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_19   |                5 |             24 |         4.80 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_7    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_32   |               11 |             24 |         2.18 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_4    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_29   |                4 |             24 |         6.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_38   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_14   |                5 |             24 |         4.80 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_2    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_27   |               11 |             24 |         2.18 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg__0   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg__0_1 |                5 |             24 |         4.80 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_49   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_25   |                9 |             24 |         2.67 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_1    | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_26   |               22 |             24 |         1.09 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_35   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_11   |                7 |             24 |         3.43 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_46   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_22   |                4 |             24 |         6.00 |
+|  pll/inst/clk_out1       | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_39   | CPU/MWinsnLatch/genDFFs[28].dffe/q_reg_15   |                5 |             24 |         4.80 |
+|  pll/inst/clk_out1       |                                             |                                             |               29 |             39 |         1.34 |
+|  clk0                    | CPU/DXlatchALUop/genDFFs[2].dffe/q_reg_1    |                                             |              182 |            417 |         2.29 |
++--------------------------+---------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
 
 

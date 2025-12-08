@@ -78,19 +78,28 @@ create_project -in_memory -part xc7a100tcsg324-1
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
+set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
 set_property webtalk.parent_dir C:/Users/ss1434/lab10-finalproj/lab10finalProj.cache/wt [current_project]
 set_property parent.project_path C:/Users/ss1434/lab10-finalproj/lab10finalProj.xpr [current_project]
+set_property XPM_LIBRARIES XPM_CDC [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property ip_output_repo c:/Users/ss1434/lab10-finalproj/lab10finalProj.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
+read_mem {
+  C:/Users/ss1434/Downloads/drumsequencer.mem
+  C:/Users/ss1434/Downloads/image.mem
+  C:/Users/ss1434/Downloads/colors.mem
+}
 read_verilog -library xil_defaultlib {
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CLA_8.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/CarryCalc.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/ROM.v
+  C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v
+  C:/Users/ss1434/Downloads/lab6-7_kit/VGATimingGenerator.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/alu/alu.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/dec5to32.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v
@@ -105,6 +114,16 @@ read_verilog -library xil_defaultlib {
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/zeroReg.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v
 }
+read_ip -quiet c:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
+set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_ooc.xdc]
+
+read_ip -quiet c:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_1/clk_wiz_1.xci
+set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1_ooc.xdc]
+
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
 # stitched into the results of this synthesis run. Any black boxes in the
