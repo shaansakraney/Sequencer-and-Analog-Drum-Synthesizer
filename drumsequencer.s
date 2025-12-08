@@ -139,7 +139,12 @@ addi $r8, $r2, 0                   #Shift through r7 for layer 2
     nop
 
 endOfPlayMusic:
-j layerShifts
+bne $r14, $r15, layerShifts
+nop
+nop
+j playIsGood
+nop
+nop
 
 
 
