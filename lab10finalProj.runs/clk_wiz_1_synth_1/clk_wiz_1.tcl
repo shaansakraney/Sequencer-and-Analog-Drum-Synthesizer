@@ -90,7 +90,7 @@ set_property ip_output_repo c:/Users/ss1434/lab10-finalproj/lab10finalProj.cache
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_ip -quiet c:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_1/clk_wiz_1.xci
+read_ip -quiet C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_1/clk_wiz_1.xci
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1_ooc.xdc]

@@ -1,7 +1,7 @@
 // Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2021.1 (win64) Build 3247384 Thu Jun 10 19:36:33 MDT 2021
-// Date        : Sun Dec  7 22:50:52 2025
+// Date        : Mon Dec  8 17:22:18 2025
 // Host        : P1-03 running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode synth_stub
 //               c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1_stub.v

@@ -114,12 +114,12 @@ read_verilog -library xil_defaultlib {
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Regfile/zeroReg.v
   C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v
 }
-read_ip -quiet c:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
+read_ip -quiet C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_ooc.xdc]
 
-read_ip -quiet c:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_1/clk_wiz_1.xci
+read_ip -quiet C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/ip/clk_wiz_1/clk_wiz_1.xci
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1_ooc.xdc]

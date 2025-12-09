@@ -17,7 +17,7 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100
 INFO: [Device 21-403] Loading part xc7a100tcsg324-1
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 22948
+INFO: [Synth 8-7075] Helper process launched with PID 10008
 WARNING: [Synth 8-6901] identifier 'DXinsn_out' is used before its declaration [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/processor.v:170]
 WARNING: [Synth 8-6901] identifier 'RDeffmem' is used before its declaration [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/processor.v:218]
 WARNING: [Synth 8-6901] identifier 'RDeffmem' is used before its declaration [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/processor.v:218]
@@ -37,11 +37,11 @@ WARNING: [Synth 8-6901] identifier 'RDeffwr' is used before its declaration [C:/
 WARNING: [Synth 8-6901] identifier 'RDeffwr' is used before its declaration [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/processor.v:316]
 WARNING: [Synth 8-1935] empty port in module declaration [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v:33]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1329.094 ; gain = 0.000
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1329.645 ; gain = 0.000
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'Wrapper' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v:27]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_1' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-15756-P1-03/realtime/clk_wiz_1_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_1' (1#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-15756-P1-03/realtime/clk_wiz_1_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_1' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-22588-P1-03/realtime/clk_wiz_1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_1' (1#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-22588-P1-03/realtime/clk_wiz_1_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'processor' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/processor.v:20]
 INFO: [Synth 8-6157] synthesizing module 'singleReg' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/singleReg.v:1]
 INFO: [Synth 8-6157] synthesizing module 'dffe_ref' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/multdiv/dffe_ref.v:1]
@@ -81,100 +81,103 @@ INFO: [Synth 8-6155] done synthesizing module 'regfile' (16#1) [C:/Users/ss1434/
 INFO: [Synth 8-6157] synthesizing module 'RAM' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:2]
 INFO: [Synth 8-6155] done synthesizing module 'RAM' (17#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:2]
 INFO: [Synth 8-6157] synthesizing module 'VGAController' [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:2]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-15756-P1-03/realtime/clk_wiz_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (18#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-15756-P1-03/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-22588-P1-03/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (18#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/.Xil/Vivado-22588-P1-03/realtime/clk_wiz_0_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'VGATimingGenerator' [C:/Users/ss1434/Downloads/lab6-7_kit/VGATimingGenerator.v:2]
 	Parameter HEIGHT bound to: 480 - type: integer 
 	Parameter WIDTH bound to: 640 - type: integer 
 INFO: [Synth 8-6155] done synthesizing module 'VGATimingGenerator' (19#1) [C:/Users/ss1434/Downloads/lab6-7_kit/VGATimingGenerator.v:2]
-WARNING: [Synth 8-567] referenced signal 'y' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:97]
-WARNING: [Synth 8-567] referenced signal 'x' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:97]
-WARNING: [Synth 8-567] referenced signal 'isPlay' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:97]
-WARNING: [Synth 8-567] referenced signal 'xTickval' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:97]
-WARNING: [Synth 8-567] referenced signal 'currLayer' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:97]
+WARNING: [Synth 8-567] referenced signal 'isPlay' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:111]
+WARNING: [Synth 8-567] referenced signal 'x' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:111]
+WARNING: [Synth 8-567] referenced signal 'xTickval' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:111]
+WARNING: [Synth 8-567] referenced signal 'y' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:111]
+WARNING: [Synth 8-567] referenced signal 'currLayer' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:111]
+WARNING: [Synth 8-567] referenced signal 'L1data' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:111]
+WARNING: [Synth 8-567] referenced signal 'L2data' should be on the sensitivity list [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:111]
 INFO: [Synth 8-6157] synthesizing module 'RAM__parameterized0' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:2]
 	Parameter DATA_WIDTH bound to: 9 - type: integer 
 	Parameter ADDRESS_WIDTH bound to: 20 - type: integer 
 	Parameter DEPTH bound to: 307200 - type: integer 
-	Parameter MEMFILE bound to: 280'b0100001100111010001011110101010101110011011001010111001001110011001011110111001101110011001100010011010000110011001101000010111101000100011011110111011101101110011011000110111101100001011001000111001100101111011010010110110101100001011001110110010100101110011011010110010101101101 
+	Parameter MEMFILE bound to: 296'b01000011001110100010111101010101011100110110010101110010011100110010111101110011011100110011000100110100001100110011010000101111010001000110111101110111011011100110110001101111011000010110010001110011001011110110100101101101011000010110011101100101010000100101011100101110011011010110010101101101 
 WARNING: [Synth 8-6896] loop limit (65536) exceeded inside initial block, initial block items will be ignored [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:13]
 INFO: [Synth 8-6155] done synthesizing module 'RAM__parameterized0' (19#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:2]
-WARNING: [Synth 8-7071] port 'dataIn' of module 'RAM' is unconnected for instance 'ImageData' [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:128]
-WARNING: [Synth 8-7023] instance 'ImageData' of module 'RAM' has 5 connections declared, but only 4 given [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:128]
+WARNING: [Synth 8-7071] port 'dataIn' of module 'RAM' is unconnected for instance 'ImageData' [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:172]
+WARNING: [Synth 8-7023] instance 'ImageData' of module 'RAM' has 5 connections declared, but only 4 given [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:172]
 INFO: [Synth 8-6157] synthesizing module 'RAM__parameterized1' [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:2]
 	Parameter DATA_WIDTH bound to: 12 - type: integer 
 	Parameter ADDRESS_WIDTH bound to: 9 - type: integer 
 	Parameter DEPTH bound to: 256 - type: integer 
-	Parameter MEMFILE bound to: 288'b010000110011101000101111010101010111001101100101011100100111001100101111011100110111001100110001001101000011001100110100001011110100010001101111011101110110111001101100011011110110000101100100011100110010111101100011011011110110110001101111011100100111001100101110011011010110010101101101 
-INFO: [Synth 8-3876] $readmem data file 'C:/Users/ss1434/Downloads/colors.mem' is read successfully [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:17]
+	Parameter MEMFILE bound to: 304'b0100001100111010001011110101010101110011011001010111001001110011001011110111001101110011001100010011010000110011001101000010111101000100011011110111011101101110011011000110111101100001011001000111001100101111011000110110111101101100011011110111001001110011010000100101011100101110011011010110010101101101 
+INFO: [Synth 8-3876] $readmem data file 'C:/Users/ss1434/Downloads/colorsBW.mem' is read successfully [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:17]
 INFO: [Synth 8-6155] done synthesizing module 'RAM__parameterized1' (19#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/RAM.v:2]
-WARNING: [Synth 8-7071] port 'dataIn' of module 'RAM' is unconnected for instance 'ColorPalette' [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:142]
-WARNING: [Synth 8-7023] instance 'ColorPalette' of module 'RAM' has 5 connections declared, but only 4 given [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:142]
+WARNING: [Synth 8-7071] port 'dataIn' of module 'RAM' is unconnected for instance 'ColorPalette' [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:186]
+WARNING: [Synth 8-7023] instance 'ColorPalette' of module 'RAM' has 5 connections declared, but only 4 given [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:186]
 INFO: [Synth 8-6155] done synthesizing module 'VGAController' (20#1) [C:/Users/ss1434/Downloads/lab6-7_kit/VGAController.v:2]
 WARNING: [Synth 8-308] ignoring empty port [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v:34]
 INFO: [Synth 8-6155] done synthesizing module 'Wrapper' (21#1) [C:/Users/ss1434/lab10-finalproj/lab10finalProj.srcs/sources_1/imports/proc/Wrapper.v:27]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1359.547 ; gain = 30.453
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1358.438 ; gain = 28.793
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1359.547 ; gain = 30.453
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1358.438 ; gain = 28.793
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1359.547 ; gain = 30.453
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1358.438 ; gain = 28.793
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.049 . Memory (MB): peak = 1359.547 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.047 . Memory (MB): peak = 1358.438 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'myVga/pll'
-Finished Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'myVga/pll'
-Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1/clk_wiz_1_in_context.xdc] for cell 'pll'
+Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'myVga/pll25'
+Finished Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'myVga/pll25'
+Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1/clk_wiz_1_in_context.xdc] for cell 'pll50'
 WARNING: [Constraints 18-619] A clock with name 'clock' already exists, overwriting the previous clock with the same name. [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1/clk_wiz_1_in_context.xdc:1]
-Finished Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1/clk_wiz_1_in_context.xdc] for cell 'pll'
+Finished Parsing XDC File [c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1/clk_wiz_1_in_context.xdc] for cell 'pll50'
 Parsing XDC File [C:/Users/ss1434/lab10-finalproj/master.xdc]
 Finished Parsing XDC File [C:/Users/ss1434/lab10-finalproj/master.xdc]
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ss1434/lab10-finalproj/master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/Wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1401.586 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1440.012 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1401.586 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1440.012 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1401.586 ; gain = 72.492
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1440.012 ; gain = 110.367
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a100tcsg324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1401.586 ; gain = 72.492
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1440.012 ; gain = 110.367
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 Applied set_property IO_BUFFER_TYPE = NONE for clock. (constraint file  c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1/clk_wiz_1_in_context.xdc, line 3).
 Applied set_property CLOCK_BUFFER_TYPE = NONE for clock. (constraint file  c:/Users/ss1434/lab10-finalproj/lab10finalProj.gen/sources_1/ip/clk_wiz_1/clk_wiz_1/clk_wiz_1_in_context.xdc, line 4).
-Applied set_property KEEP_HIERARCHY = SOFT for myVga/pll. (constraint file  auto generated constraint).
-Applied set_property KEEP_HIERARCHY = SOFT for pll. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for myVga/pll25. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for pll50. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1401.586 ; gain = 72.492
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1440.012 ; gain = 110.367
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1401.586 ; gain = 72.492
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1440.012 ; gain = 110.367
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   3 Input   12 Bit       Adders := 2     
+	   2 Input   20 Bit       Adders := 1     
+	   3 Input   12 Bit       Adders := 1     
 	   2 Input   10 Bit       Adders := 2     
 +---XORs : 
 	   3 Input      1 Bit         XORs := 128   
@@ -186,6 +189,8 @@ Detailed RTL Component Info :
 	               10 Bit    Registers := 3     
 	                9 Bit    Registers := 1     
 	                1 Bit    Registers := 1670  
++---Multipliers : 
+	              20x20  Multipliers := 1     
 +---RAMs : 
 	            2700K Bit	(307200 X 9 bit)          RAMs := 1     
 	             128K Bit	(4096 X 32 bit)          RAMs := 1     
@@ -195,7 +200,7 @@ Detailed RTL Component Info :
 +---Muxes : 
 	   2 Input   32 Bit        Muxes := 70    
 	   4 Input   32 Bit        Muxes := 1     
-	   2 Input   12 Bit        Muxes := 2     
+	   5 Input   12 Bit        Muxes := 1     
 	   2 Input   10 Bit        Muxes := 1     
 	   9 Input   10 Bit        Muxes := 1     
 	   2 Input    9 Bit        Muxes := 1     
@@ -205,7 +210,7 @@ Detailed RTL Component Info :
 	   2 Input    3 Bit        Muxes := 1     
 	   4 Input    2 Bit        Muxes := 1     
 	   3 Input    2 Bit        Muxes := 1     
-	   2 Input    1 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 4     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -223,10 +228,10 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 DSP Report: Generating DSP myVga/imgAddress, operation Mode is: C+(A:0x280)*B.
 DSP Report: operator myVga/imgAddress is absorbed into DSP myVga/imgAddress.
-DSP Report: operator myVga/imgAddress0 is absorbed into DSP myVga/imgAddress.
+DSP Report: operator myVga/ is absorbed into DSP myVga/imgAddress.
 warning: Removed RAM myVga/ImageData/MemoryArray_reg due to inactive write enable
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1401.586 ; gain = 72.492
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1440.012 ; gain = 110.367
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -240,21 +245,12 @@ ROM: Preliminary Mapping Report
 +------------+---------------------+---------------+----------------+
 
 
-Block RAM: Preliminary Mapping Report (see note below)
-+---------------------+-----------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|Module Name          | RTL Object      | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
-+---------------------+-----------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|RAM__parameterized1: | MemoryArray_reg | 256 x 12(NO_CHANGE)    | W | R |                        |   |   | Port A           | 1      | 0      | 
-+---------------------+-----------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-
-Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
-
 DSP: Preliminary Mapping Report (see note below)
-+--------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
-|Module Name   | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
-+--------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
-|VGAController | C+(A:0x280)*B | 9      | 10     | 10     | -      | 19     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
-+--------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Wrapper     | C+(A:0x280)*B | 9      | 10     | 10     | -      | 19     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
 
 Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
 ---------------------------------------------------------------------------------
@@ -265,34 +261,19 @@ Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-565] redefining clock 'clock'
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 1401.586 ; gain = 72.492
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 1440.012 ; gain = 110.367
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1489.312 ; gain = 160.219
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
-Start ROM, RAM, DSP, Shift Register and Retiming Reporting
----------------------------------------------------------------------------------
-
-Block RAM: Final Mapping Report
-+---------------------+-----------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|Module Name          | RTL Object      | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
-+---------------------+-----------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-|RAM__parameterized1: | MemoryArray_reg | 256 x 12(NO_CHANGE)    | W | R |                        |   |   | Port A           | 1      | 0      | 
-+---------------------+-----------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
-
----------------------------------------------------------------------------------
-Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-7052] The timing for the instance myVga/ColorPalette/MemoryArray_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished Technology Mapping : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -310,37 +291,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished IO Insertion : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -369,48 +350,47 @@ Report BlackBoxes:
 +------+--------------+----------+
 
 Report Cell Usage: 
-+------+---------+------+
-|      |Cell     |Count |
-+------+---------+------+
-|1     |clk_wiz  |     2|
-|3     |BUFG     |     1|
-|4     |CARRY4   |     9|
-|5     |LUT1     |     6|
-|6     |LUT2     |   479|
-|7     |LUT3     |    72|
-|8     |LUT4     |   273|
-|9     |LUT5     |   578|
-|10    |LUT6     |  1498|
-|11    |MUXF7    |    10|
-|12    |MUXF8    |     1|
-|13    |RAMB18E1 |     1|
-|14    |SRL16E   |     5|
-|15    |FDRE     |  1311|
-|16    |IBUF     |    12|
-|17    |OBUF     |    50|
-+------+---------+------+
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |clk_wiz |     2|
+|3     |BUFG    |     1|
+|4     |CARRY4  |     5|
+|5     |LUT1    |     7|
+|6     |LUT2    |   480|
+|7     |LUT3    |    55|
+|8     |LUT4    |   270|
+|9     |LUT5    |   577|
+|10    |LUT6    |  1511|
+|11    |MUXF7   |    10|
+|12    |MUXF8   |     1|
+|13    |SRL16E  |     5|
+|14    |FDRE    |  1311|
+|15    |IBUF    |    12|
+|16    |OBUF    |    50|
++------+--------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.359 ; gain = 159.715
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:28 ; elapsed = 00:00:36 . Memory (MB): peak = 1489.312 ; gain = 118.180
-Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.312 ; gain = 160.219
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1489.359 ; gain = 78.141
+Synthesis Optimization Complete : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1489.359 ; gain = 159.715
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.051 . Memory (MB): peak = 1492.523 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 21 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.053 . Memory (MB): peak = 1494.145 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 16 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-140] Inserted 1 IBUFs to IO ports without IO buffers.
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1496.184 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1500.781 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete, checksum: 1a6d7a4e
+Synth Design complete, checksum: edf7126f
 INFO: [Common 17-83] Releasing license: Synthesis
-67 Infos, 31 Warnings, 0 Critical Warnings and 0 Errors encountered.
+66 Infos, 33 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:40 ; elapsed = 00:00:43 . Memory (MB): peak = 1496.184 ; gain = 167.090
+synth_design: Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 1500.781 ; gain = 171.137
 INFO: [Common 17-1381] The checkpoint 'C:/Users/ss1434/lab10-finalproj/lab10finalProj.runs/synth_1/Wrapper.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file Wrapper_utilization_synth.rpt -pb Wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Dec  8 00:41:51 2025...
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  8 21:01:30 2025...

@@ -1,7 +1,7 @@
 Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2021.1 (win64) Build 3247384 Thu Jun 10 19:36:33 MDT 2021
-| Date             : Mon Dec  8 00:43:01 2025
+| Date             : Mon Dec  8 21:02:41 2025
 | Host             : P1-03 running 64-bit major release  (build 9200)
 | Command          : report_power -file Wrapper_power_routed.rpt -pb Wrapper_power_summary_routed.pb -rpx Wrapper_power_routed.rpx
 | Design           : Wrapper
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.313        |
+| Total On-Chip Power (W)  | 0.319        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.215        |
+| Dynamic (W)              | 0.221        |
 | Device Static (W)        | 0.098        |
 | Effective TJA (C/W)      | 4.6          |
-| Max Ambient (C)          | 83.6         |
-| Junction Temperature (C) | 26.4         |
+| Max Ambient (C)          | 83.5         |
+| Junction Temperature (C) | 26.5         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -53,19 +53,18 @@ Table of Contents
 | On-Chip                 | Power (W) | Used     | Available | Utilization (%) |
 +-------------------------+-----------+----------+-----------+-----------------+
 | Clocks                  |     0.005 |        9 |       --- |             --- |
-| Slice Logic             |     0.004 |     4853 |       --- |             --- |
-|   LUT as Logic          |     0.004 |     2507 |     63400 |            3.95 |
-|   Register              |    <0.001 |     1315 |    126800 |            1.04 |
+| Slice Logic             |     0.004 |     4838 |       --- |             --- |
+|   LUT as Logic          |     0.004 |     2501 |     63400 |            3.94 |
+|   Register              |    <0.001 |     1314 |    126800 |            1.04 |
 |   F7/F8 Muxes           |    <0.001 |       11 |     63400 |            0.02 |
 |   LUT as Shift Register |    <0.001 |        4 |     19000 |            0.02 |
-|   CARRY4                |    <0.001 |        9 |     15850 |            0.06 |
-|   Others                |     0.000 |      669 |       --- |             --- |
-| Signals                 |     0.005 |     3795 |       --- |             --- |
-| Block RAM               |     0.000 |      0.5 |       135 |            0.37 |
-| PLL                     |     0.197 |        2 |         6 |           33.33 |
+|   CARRY4                |    <0.001 |        5 |     15850 |            0.03 |
+|   Others                |     0.000 |      665 |       --- |             --- |
+| Signals                 |     0.005 |     3791 |       --- |             --- |
+| PLL                     |     0.202 |        2 |         6 |           33.33 |
 | I/O                     |     0.005 |       63 |       210 |           30.00 |
 | Static Power            |     0.098 |          |           |                 |
-| Total                   |     0.313 |          |           |                 |
+| Total                   |     0.319 |          |           |                 |
 +-------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -75,9 +74,9 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.047 |       0.031 |      0.016 |       NA    | Unspecified | NA         |
-| Vccaux    |       1.800 |     0.118 |       0.100 |      0.018 |       NA    | Unspecified | NA         |
-| Vcco33    |       3.300 |     0.005 |       0.001 |      0.004 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.048 |       0.032 |      0.016 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.120 |       0.102 |      0.018 |       NA    | Unspecified | NA         |
+| Vcco33    |       3.300 |     0.006 |       0.002 |      0.004 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -128,16 +127,16 @@ Table of Contents
 2.2 Clock Constraints
 ---------------------
 
-+--------------------+-----------------------------------+-----------------+
-| Clock              | Domain                            | Constraint (ns) |
-+--------------------+-----------------------------------+-----------------+
-| clk_out1_clk_wiz_0 | myVga/pll/inst/clk_out1_clk_wiz_0 |            40.0 |
-| clk_out1_clk_wiz_1 | pll/inst/clk_out1_clk_wiz_1       |            20.0 |
-| clkfbout_clk_wiz_0 | myVga/pll/inst/clkfbout_clk_wiz_0 |            40.0 |
-| clkfbout_clk_wiz_1 | pll/inst/clkfbout_clk_wiz_1       |            20.0 |
-| sys_clk_pin        | clock                             |            10.0 |
-| sys_clk_pin        | clock_IBUF                        |            10.0 |
-+--------------------+-----------------------------------+-----------------+
++--------------------+-------------------------------------+-----------------+
+| Clock              | Domain                              | Constraint (ns) |
++--------------------+-------------------------------------+-----------------+
+| clk_out1_clk_wiz_0 | myVga/pll25/inst/clk_out1_clk_wiz_0 |            40.0 |
+| clk_out1_clk_wiz_1 | pll50/inst/clk_out1_clk_wiz_1       |            20.0 |
+| clkfbout_clk_wiz_0 | myVga/pll25/inst/clkfbout_clk_wiz_0 |            10.0 |
+| clkfbout_clk_wiz_1 | pll50/inst/clkfbout_clk_wiz_1       |            20.0 |
+| sys_clk_pin        | clock                               |            10.0 |
+| sys_clk_pin        | clock_IBUF                          |            10.0 |
++--------------------+-------------------------------------+-----------------+
 
 
 3. Detailed Reports
@@ -149,19 +148,19 @@ Table of Contents
 +------------------------+-----------+
 | Name                   | Power (W) |
 +------------------------+-----------+
-| Wrapper                |     0.215 |
+| Wrapper                |     0.221 |
 |   CPU                  |     0.010 |
 |     DXlatchOpcode      |     0.002 |
 |     FDlatchInsn        |     0.002 |
-|     MWinsnLatch        |     0.002 |
+|     MWinsnLatch        |     0.001 |
 |       genDFFs[27].dffe |     0.001 |
 |     PCreg              |     0.001 |
 |     XMALUoutput        |     0.001 |
 |   RegisterFile         |     0.002 |
-|   myVga                |     0.098 |
-|     pll                |     0.098 |
-|       inst             |     0.098 |
-|   pll                  |     0.100 |
+|   myVga                |     0.104 |
+|     pll25              |     0.103 |
+|       inst             |     0.103 |
+|   pll50                |     0.100 |
 |     inst               |     0.100 |
 +------------------------+-----------+
 

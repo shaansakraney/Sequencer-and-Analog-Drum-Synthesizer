@@ -126,7 +126,7 @@ module regfile (
     assign tickOneHot[0] = (playin == 1'b1) ? ((regOut[6] == 3'd7) ? 1'b1 : 1'b0) : 1'b0;
     
 	//output assignments:
-	assign outLeds = {16'b0, tickOneHot, regOut[10][7:0]};
+	assign outLeds = {16'b0, tickOneHot, regOut[10][0], regOut[10][1], regOut[10][2], regOut[10][3], regOut[10][4], regOut[10][5], regOut[10][6], regOut[10][7]};
 	//use regOut[9] to 7 segment display
 	assign layersOut = regOut[29];
 	assign currLayer = regOut[9][1];

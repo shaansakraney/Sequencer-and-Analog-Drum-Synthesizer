@@ -31,18 +31,23 @@ module Wrapper (clock,
 				layer0, layer1,
 				CA, CB, CC, CD, CE, CF, CG, AN, //7 segment display
 				hSync, vSync, VGA_R, VGA_G,  VGA_B,  //VGA
-				);
+                );
 	input clock;
 	//input: switches and buttons
 	wire reset;
 	assign reset = 1'b0;
     
     //make 50MHz clock
-    wire clk50;
-    clk_wiz_1 pll(
-		.clk_out1(clk50), 	// 50 MHz output clock
+    wire clk50, locked1, locked2;
+    
+    
+	// Using PLL to make a 50 MHz clock
+
+    
+    clk_wiz_1 pll50(
+        .clk_out1(clk50), 	// 50 MHz output clock
 		.reset(reset),
-		.locked(locked), 
+		.locked(locked2), 
 		.clk_in1(clock)); 	// 100 MHz system clock input
 
 	//VGA outputs:
@@ -64,7 +69,7 @@ module Wrapper (clock,
 	wire currLayer;
     
     //layer switches
-	assign switches = {SW[15:8]};
+	assign switches = {SW[8], SW[9], SW[10], SW[11], SW[12], SW[13], SW[14], SW[15]};
 	//play I/O
 	assign play = SW[0];
 	assign LEDrgb[0] = 1'b0;
